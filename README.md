@@ -14,3 +14,4 @@ GET komik
 <img width="959" height="481" alt="image" src="https://github.com/user-attachments/assets/38d0fb10-5a32-4ecd-af37-788f20b40a07" />
 DELETE komik
 <img width="959" height="507" alt="image" src="https://github.com/user-attachments/assets/89f7c4cb-c114-4960-b1dd-8f1d87a4a016" />
+<img width="959" height="497" alt="image" src="https://github.com/user-attachments/assets/ff0cd80b-47bf-4169-9c20-6721b74fb954" />
